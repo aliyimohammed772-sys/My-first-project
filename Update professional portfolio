@@ -7,7 +7,15 @@ Writing
     <meta name="description" content="Portfolio of Mohammed Aliyi Mohammed, Computer Science student and aspiring System Administrator.">
     <title>Mohammed Aliyi Mohammed | Portfolio</title>
 
-    <style>
+    <style>CSS
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 20px;
+}
         * {
             margin: 0;
             padding: 0;
