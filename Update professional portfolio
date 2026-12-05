@@ -144,7 +144,10 @@ Writing
     </nav>
 </header>
 
-<section class="hero" id="home">
+<section class="hero" id="home">HTML
+<img src="profile.jpg"
+     alt="Mohammed Aliyi Mohammed"
+     class="profile-photo">
     <h1>Mohammed Aliyi Mohammed</h1>
     <p>Computer Science Student | Aspiring System Administrator</p>
     <p>Learning, Building and Growing in Technology.</p>
