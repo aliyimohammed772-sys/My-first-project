@@ -1,4 +1,29 @@
-CSS
+CS
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    background: #0b1f3a;
+    padding: 18px 0;
+    border-top: 1px solid #168cff;
+    border-bottom: 1px solid #168cff;
+}
+
+.marquee-content {
+    display: inline-block;
+    color: #38bdf8;
+    font-weight: bold;
+    font-size: 18px;
+    animation: moveText 18s linear infinite;
+}
+
+@keyframes moveText {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
 
 body {
     font-family: Arial, sans-serif;
