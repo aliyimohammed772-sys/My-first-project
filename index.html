@@ -1,8 +1,54 @@
 
 
+HTML
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+
+    <div class="container">
+        <h2>Register New Student</h2>
+
+        <input type="text" id="name"
+        placeholder="Student Name">
+
+        <input type="text" id="studentId"
+        placeholder="Student ID">
+
+        <input type="text" id="department"
+        placeholder="Department">
+
+        <button onclick="addStudent()">
+            Add Student
+        </button>
+
+        <h2>Student List</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Student ID</th>
+                    <th>Department</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohammed Aliyi | Portfolio</title>
