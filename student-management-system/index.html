@@ -1,1 +1,109 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Oda Bultum University | Computer Science</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#register">Add Student</a>
+        <a href="#students">Student List</a>
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+
+            <div class="stats">
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>University</h3>
+                    <p>OBU</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="register">
+            <h2>Register New Student</h2>
+
+            <form id="studentForm">
+                <label>Student ID</label>
+                <input type="text" id="studentId"
+                    placeholder="Enter student ID" required>
+
+                <label>Full Name</label>
+                <input type="text" id="studentName"
+                    placeholder="Enter full name" required>
+
+                <label>Department</label>
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option>Computer Science</option>
+                    <option>Information Technology</option>
+                    <option>Software Engineering</option>
+                </select>
+
+                <label>Academic Year</label>
+                <select id="year" required>
+                    <option value="">Select Year</option>
+                    <option>First Year</option>
+                    <option>Second Year</option>
+                    <option>Third Year</option>
+                    <option>Fourth Year</option>
+                </select>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section id="students">
+            <h2>Registered Students</h2>
+
+            <input type="search" id="searchStudent"
+                placeholder="Search students...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Year</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Management System</p>
+        <p>Oda Bultum University</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
 
